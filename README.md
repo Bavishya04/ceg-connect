@@ -2,27 +2,25 @@
 
 A modern social platform for College of Engineering, Guindy students to connect, collaborate, and share within their college community.
 
-
 ## Screenshots
 
 ### Login Page
-![Login Page](screenshots/login.png)
+![Login Page](Screenshots/login.png)
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](Screenshots/dashboard.png)
 
 ### Feed
-![Feed](screenshots/feed.png)
+![Feed](Screenshots/feed.png)
 
 ### Communities
-![Communities](screenshots/communities.png)
+![Communities](Screenshots/communities.png)
 
 ### Groups
-![Groups](screenshots/groups.png)
+![Groups](Screenshots/groups.png)
 
 ### Profile
-![Profile](screenshots/profile.png)
-
+![Profile](Screenshots/profile.png)
 
 ## 🚀 Features
 
